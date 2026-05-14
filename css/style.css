@@ -1,0 +1,291 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #fffaf5;
+    overflow-x: hidden;
+}
+
+/* =========================
+   HOMEPAGE
+========================= */
+
+.homepage-container {
+    position: relative;
+    width: 100vw;
+    min-height: 100vh;
+}
+
+.homepage-image {
+    width: 100vw;
+    height: auto;
+    display: block;
+}
+
+.card {
+    position: absolute;
+    border-radius: 30px;
+    transition: 0.2s ease;
+}
+
+.card:hover {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(2px);
+}
+
+.breads {
+    left: 19.5%;
+    top: 51%;
+    width: 18.5%;
+    height: 30%;
+}
+
+.desserts {
+    left: 40.8%;
+    top: 51%;
+    width: 18.5%;
+    height: 30%;
+}
+
+.jams {
+    left: 62%;
+    top: 51%;
+    width: 18.5%;
+    height: 30%;
+}
+
+/* =========================
+   CATEGORY PAGES
+========================= */
+
+.category-body {
+    background: #fffaf5;
+    min-height: 100vh;
+
+    background-image:
+        radial-gradient(circle at top left, rgba(191,223,242,0.35), transparent 20%),
+        radial-gradient(circle at bottom right, rgba(246,200,210,0.25), transparent 20%);
+}
+
+.category-page {
+    width: min(90%, 1000px);
+    margin: 0 auto;
+    padding-top: 2.5rem;
+    padding-bottom: 5rem;
+}
+
+/* back button */
+
+.home-button {
+    display: inline-block;
+    text-decoration: none;
+
+    color: #7a604d;
+
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+
+    transition: 0.25s ease;
+}
+
+.home-button:hover {
+    color: #9b7a63;
+}
+
+/* category titles */
+
+.category-header {
+    text-align: center;
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+}
+
+.category-header h1 {
+    font-family: 'Parisienne', cursive;
+    font-size: clamp(4rem, 8vw, 6rem);
+    color: #7a604d;
+}
+
+/* recipe title list */
+
+.recipe-title-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem;
+    align-items: center;
+}
+
+.recipe-title {
+    text-decoration: none;
+
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+
+    color: #7a604d;
+
+    transition: 0.2s ease;
+    position: relative;
+}
+
+.recipe-title::after {
+    content: "";
+    position: absolute;
+
+    left: 0;
+    bottom: -6px;
+
+    width: 0%;
+    height: 2px;
+
+    background: #a9cce7;
+
+    transition: 0.25s ease;
+}
+
+.recipe-title:hover {
+    color: #9b7a63;
+}
+
+.recipe-title:hover::after {
+    width: 100%;
+}
+
+/* =========================
+   RECIPE PAGES
+========================= */
+
+.recipe-body {
+    background: #fffaf5;
+    min-height: 100vh;
+
+    background-image:
+        radial-gradient(circle at top left, rgba(191,223,242,0.35), transparent 22%),
+        radial-gradient(circle at bottom right, rgba(246,200,210,0.28), transparent 24%);
+}
+
+.recipe-page {
+    width: min(90%, 1000px);
+    margin: 0 auto;
+    padding-top: 2.5rem;
+    padding-bottom: 5rem;
+}
+
+.recipe-header {
+    text-align: center;
+    margin-top: 2rem;
+    margin-bottom: 2.5rem;
+}
+
+.recipe-header h1 {
+    font-family: 'Parisienne', cursive;
+    font-size: clamp(4rem, 8vw, 6rem);
+    color: #7a604d;
+    line-height: 1.1;
+}
+
+/* recipe info boxes */
+
+.recipe-info {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+
+    margin-bottom: 3rem;
+}
+
+.recipe-info div {
+    background: #f6e8ed;
+    border: 2px solid #a9cce7;
+    border-radius: 24px;
+
+    padding: 1.2rem;
+    text-align: center;
+
+    box-shadow: 0 8px 20px rgba(122,96,77,0.06);
+}
+
+.recipe-info h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.25rem;
+    color: #7a604d;
+    margin-bottom: 0.4rem;
+}
+
+.recipe-info p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem;
+    color: #8a6b55;
+}
+
+/* recipe content */
+
+.recipe-content {
+    background: rgba(255, 255, 255, 0.55);
+
+    border: 2px solid rgba(169, 204, 231, 0.7);
+    border-radius: 34px;
+
+    padding: 3rem;
+
+    box-shadow: 0 12px 30px rgba(122,96,77,0.08);
+}
+
+.recipe-section {
+    margin-bottom: 3rem;
+}
+
+.recipe-section:last-child {
+    margin-bottom: 0;
+}
+
+.recipe-section h2 {
+    font-family: 'Parisienne', cursive;
+    font-size: 3.2rem;
+    color: #7a604d;
+    margin-bottom: 1rem;
+}
+
+.recipe-section ul,
+.recipe-section ol {
+    padding-left: 1.5rem;
+}
+
+.recipe-section li {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.35rem;
+    line-height: 1.8;
+    color: #6f5849;
+    margin-bottom: 0.7rem;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 800px) {
+
+    .recipe-info {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .recipe-content {
+        padding: 2rem;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .recipe-info {
+        grid-template-columns: 1fr;
+    }
+
+    .category-header h1,
+    .recipe-header h1 {
+        font-size: 4rem;
+    }
+
+}
